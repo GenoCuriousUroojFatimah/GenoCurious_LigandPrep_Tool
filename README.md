@@ -135,10 +135,11 @@ The **GenoCurious Ligand Prep Tool** window opens. For next time, you only need 
 3. Set **Process first N** to `5` for a quick test.
 4. Click **Start preparation**.
 5. When it finishes, click **Open output folder**. You will find the `sdf`, `pdb` and `pdbqt` folders and `summary.csv`.
+6. *1891 FDA approved drugs library* by **Chem Div** and *3199 FDA aaproved drugs library* by **Selleckchem**
 
 ### 9. Run your own library
 
-Choose your own SDF as the **Library (SDF)**, set **Process first N** back to `0` (all compounds) and click **Start preparation**.
+Choose your own SDF as the **Library (SDF)**, set **Process first N** back to `0` (all compounds) and click **Start preparation**. 
 
 ### Open the app next time (double-click, no commands)
 
