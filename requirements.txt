@@ -1,0 +1,5 @@
+# Windows side (the desktop app itself)
+PySide6>=6.5
+
+# Only needed if you want to build a standalone .exe
+# pyinstaller>=6.0

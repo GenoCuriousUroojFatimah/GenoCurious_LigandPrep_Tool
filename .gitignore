@@ -1,0 +1,45 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+*.spec
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---------- Virtual environments / conda ----------
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# ---------- Editors / IDEs ----------
+.vscode/
+.idea/
+*.swp
+*~
+
+# ---------- OS junk ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- Logs and temp files ----------
+*.log
+*.tmp
+
+# ---------- Run output and big data (keep the repo small) ----------
+output/
+outputs/
+ligands_out/
+data/
+*.pdbqt
+*.pdb
+# keep tiny example inputs if you add them
+!examples/
+!examples/*.sdf
