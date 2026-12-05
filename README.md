@@ -1,6 +1,6 @@
 # GenoCurious Ligand Prep Tool
 
-**by Urooj Fatimah**
+**by Urooj Fatimah** uroojfatimah74@gmail.com
 
 A light-blue and navy desktop app that turns a big SDF library of compounds into docking-ready
 **3D PDB** and **PDBQT** files. It uses **RDKit** and **Meeko** (no Open Babel) and runs the
@@ -192,6 +192,8 @@ GenoCurious-Ligand-Prep-Tool/
   README.md
   .gitignore
 ```
+## WSL Download
+If you are unable to download WSL then watch this youtube tutorial **https://www.youtube.com/watch?v=gTf32sX9ci0&t=85s**
 
 ## Troubleshooting
 
