@@ -38,6 +38,9 @@ run of thousands. You can stop and later **resume**.
 
 The conda environment is built for you by the app. Default name: `ligprep`.
 
+## WSL Download
+If you are unable to download WSL then watch this youtube tutorial **https://www.youtube.com/watch?v=gTf32sX9ci0&t=85s**
+
 ## Sample data included
 
 The `examples/` folder comes with **two sample files of FDA-approved drugs**, so you can test the
@@ -126,6 +129,16 @@ The **GenoCurious Ligand Prep Tool** window opens. For next time, you only need 
 
 1. Under **WSL distro**, check that your Ubuntu is selected (click **Refresh** if the list is empty).
 2. Click **Set up environment** (needs internet, takes a few minutes). It builds the conda environment with RDKit and Meeko.
+It builds the chemistry toolbox the app needs inside your Ubuntu (WSL), once. It never changes anything on Windows itself.
+When you click it, the app first asks you to confirm. Then, inside the selected distro, it:
+Creates a conda environment called ligprep (the Env name box) with Python 3.11. If an environment with that name already exists, it updates it instead.
+Installs the libraries from conda-forge: RDKit, scipy, gemmi, numpy and pip.
+Installs Meeko at the version in the Meeko version box (0.8.0) using pip.
+Tests that everything imports, then prints "Setup finished, all imports work." in the log.
+Requirements: it needs Miniconda already installed in Ubuntu, at the path in Conda base ($HOME/miniconda3). It also needs internet, and it can take several minutes. The log tab shows progress, so wait for the finish message.
+When to click it: once, the first time. After that you don't need it again unless you want to update the packages.
+Check environment: this is the safe button. It only looks for the ligprep environment and the libraries, and installs nothing. You can click it first to see whether setup is needed, and click it again after setup to confirm.
+If it fails with "conda.sh not found", Miniconda isn't installed in Ubuntu yet. Step 2 of the README covers that. 
 3. Click **Check environment** and wait for the green all-clear.
 
 ### 8. Try the sample FDA-approved drug files
@@ -192,8 +205,6 @@ GenoCurious-Ligand-Prep-Tool/
   README.md
   .gitignore
 ```
-## WSL Download
-If you are unable to download WSL then watch this youtube tutorial **https://www.youtube.com/watch?v=gTf32sX9ci0&t=85s**
 
 ## Troubleshooting
 
